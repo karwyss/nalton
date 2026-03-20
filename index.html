@@ -1,0 +1,1553 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nalton Wadowice – Profesjonalne Oświetlenie | Montaż, Instalacje LED</title>
+  <meta name="description" content="Nalton Wadowice – eksperci od oświetlenia premium. Projektowanie i montaż oświetlenia LED, ogrodowego, wnętrz i elewacji. Zadzwoń: 123 123 123. Lwowska 34, Wadowice." />
+  <meta name="keywords" content="oświetlenie Wadowice, montaż oświetlenia Wadowice, instalacje LED Wadowice, oświetlenie premium, oświetlenie ogrodowe, elewacja świetlna, elektryka Wadowice" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://nalton-wadowice.pl/" />
+  <meta property="og:title" content="Nalton Wadowice – Profesjonalne Oświetlenie" />
+  <meta property="og:description" content="Montaż i projektowanie oświetlenia premium w Wadowicach i okolicach." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nalton Wadowice","description":"Profesjonalne projektowanie i montaż oświetlenia – wnętrza, elewacje, ogrody, LED.","address":{"@type":"PostalAddress","streetAddress":"Lwowska 34","addressLocality":"Wadowice","postalCode":"34-100","addressCountry":"PL"},"telephone":"+48123123123","url":"https://nalton-wadowice.pl/"}</script>
+
+  <!-- ============================================================
+       TRACKING & ANALYTICS  – uzupełnij własnymi ID przed wdrożeniem
+       ─────────────────────────────────────────────────────────────
+       GA4:        zastąp G-XXXXXXXXXX  → z Google Analytics → Admin → Data Streams
+       GTM:        zastąp GTM-XXXXXXX   → z tagmanager.google.com
+       Google Ads: zastąp AW-XXXXXXXXX  → z Google Ads → Narzędzia → Śledzenie konwersji
+       ============================================================ -->
+
+  <!-- Google Tag Manager – WKLEJ SWÓJ GTM-XXXXXXX -->
+  <!-- Odkomentuj po podaniu właściwego ID:
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-XXXXXXX');</script>
+  -->
+
+  <!-- Google Analytics 4 (bezpośrednia integracja, alternatywa dla GTM) -->
+  <!-- Odkomentuj i podaj swoje G-XXXXXXXXXX:
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX', {
+      'anonymize_ip': true,       // RODO: anonimizacja IP
+      'cookie_flags': 'SameSite=None;Secure'
+    });
+    // Google Ads remarketing + konwersje
+    gtag('config', 'AW-XXXXXXXXX');
+  </script>
+  -->
+
+  <!-- dataLayer init – musi być PRZED GTM -->
+  <script>window.dataLayer = window.dataLayer || [];</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ============================================================
+       DESIGN TOKENS  – cold white / silver / electric blue
+    ============================================================ */
+    :root {
+      /* Base */
+      --white:       #FFFFFF;
+      --off:         #F7F9FC;
+      --surface:     #EEF2F8;
+      --surface2:    #E3E8F2;
+      --border:      #D4DBE8;
+      --border2:     #C2CCE0;
+
+      /* Blue spectrum */
+      --blue:        #1A6EFA;
+      --blue-mid:    #3A85FF;
+      --blue-light:  #6AAAFF;
+      --blue-pale:   #D6E8FF;
+      --blue-ultra:  #EBF3FF;
+
+      /* Silver / steel */
+      --steel:       #8C98B0;
+      --steel-light: #B4BECE;
+      --steel-pale:  #DDE3EE;
+
+      /* Ink */
+      --ink:         #0C1120;
+      --ink2:        #1E2A40;
+      --muted:       #5A6880;
+      --muted2:      #8898B4;
+
+      /* Fonts */
+      --font-display: 'Syne', sans-serif;
+      --font-body:    'Space Grotesk', sans-serif;
+      --font-mono:    'JetBrains Mono', monospace;
+
+      --ease-out:  cubic-bezier(0.16, 1, 0.3, 1);
+      --max-w:     1280px;
+      --nav-h:     68px;
+      --shadow:    0 4px 24px rgba(12,17,32,0.07);
+      --shadow-lg: 0 16px 56px rgba(12,17,32,0.10);
+      --glow-blue: 0 0 40px rgba(26,110,250,0.18);
+    }
+
+    /* ============================================================
+       RESET & BASE
+    ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--white);
+      color: var(--muted);
+      font-family: var(--font-body);
+      font-weight: 300;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+    img { display: block; max-width: 100%; }
+    a   { text-decoration: none; color: inherit; }
+    ul  { list-style: none; }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--blue);
+    }
+
+    /* ============================================================
+       LAYOUT
+    ============================================================ */
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 40px; }
+    .section-pad { padding: 112px 0; }
+
+    /* ============================================================
+       FIXED BACKGROUND  – cool technical grid + blue glow
+    ============================================================ */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      /* subtle dot-grid */
+      background-image: radial-gradient(circle, rgba(26,110,250,0.09) 1px, transparent 1px);
+      background-size: 28px 28px;
+      pointer-events: none;
+      z-index: 0;
+    }
+    /* Blue ambient glows */
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 50% at 5%  0%,   rgba(26,110,250,0.06)  0%, transparent 55%),
+        radial-gradient(ellipse 40% 40% at 95% 100%, rgba(58,133,255,0.05)  0%, transparent 55%),
+        radial-gradient(ellipse 50% 30% at 50% 50%,  rgba(214,232,255,0.30) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    section, nav, footer { position: relative; z-index: 1; }
+
+    /* ============================================================
+       NAVBAR
+    ============================================================ */
+    #navbar {
+      position: fixed; top: 0; left: 0; right: 0;
+      z-index: 100; height: var(--nav-h);
+      display: flex; align-items: center;
+      transition: background .4s ease, box-shadow .4s ease, border-color .4s ease;
+      border-bottom: 1px solid transparent;
+    }
+    #navbar.scrolled {
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: 0 1px 32px rgba(12,17,32,0.08);
+      border-color: var(--border);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; width: 100%; }
+
+    .nav-logo { font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; color: var(--ink); letter-spacing: -0.01em; }
+    .nav-logo span { color: var(--blue); }
+
+    .nav-links { display: flex; gap: 34px; align-items: center; }
+    .nav-links a {
+      font-family: var(--font-mono); font-size: 0.68rem;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--muted); transition: color .2s ease;
+    }
+    .nav-links a:hover { color: var(--ink); }
+
+    .nav-cta {
+      background: var(--blue) !important; color: var(--white) !important;
+      padding: 10px 22px; font-weight: 500;
+      transition: background .2s ease, box-shadow .2s ease !important;
+    }
+    .nav-cta:hover { background: var(--blue-mid) !important; box-shadow: var(--glow-blue) !important; }
+
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 6px; background: none; border: none; }
+    .hamburger span { display: block; width: 24px; height: 1.5px; background: var(--ink); transition: .35s var(--ease-out); }
+    .hamburger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    .hamburger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+    .mobile-menu {
+      display: none; position: fixed;
+      top: var(--nav-h); left: 0; right: 0;
+      background: rgba(255,255,255,0.97); backdrop-filter: blur(20px);
+      padding: 32px 40px; flex-direction: column;
+      z-index: 99; border-bottom: 1px solid var(--border);
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-family: var(--font-mono); font-size: 0.74rem;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--muted); padding: 13px 0;
+      border-bottom: 1px solid var(--border); transition: color .2s ease;
+    }
+    .mobile-menu a:hover { color: var(--blue); }
+    .mobile-menu .mob-cta { border: none; margin-top: 16px; }
+
+    /* ============================================================
+       MOBILE STICKY CTA
+    ============================================================ */
+    .mobile-call-btn {
+      display: none; position: fixed; bottom: 20px; left: 50%;
+      transform: translateX(-50%); z-index: 90;
+      background: var(--blue); color: var(--white);
+      font-family: var(--font-mono); font-size: 0.68rem;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      padding: 14px 32px; align-items: center; gap: 10px;
+      box-shadow: 0 8px 32px rgba(26,110,250,0.4); white-space: nowrap;
+      animation: pulseBlu 2.8s ease-in-out infinite;
+    }
+    @keyframes pulseBlu {
+      0%,100% { box-shadow: 0 8px 28px rgba(26,110,250,0.35); }
+      50%      { box-shadow: 0 8px 52px rgba(26,110,250,0.60); }
+    }
+
+    /* ============================================================
+       BUTTONS
+    ============================================================ */
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: var(--font-mono); font-size: 0.68rem;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      padding: 14px 34px; cursor: pointer; border: none;
+      transition: background .2s ease, color .2s ease,
+                  border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-blue { background: var(--blue); color: var(--white); }
+    .btn-blue:hover { background: var(--blue-mid); box-shadow: var(--glow-blue); }
+    .btn-outline {
+      background: transparent; color: var(--ink);
+      border: 1px solid var(--border2);
+    }
+    .btn-outline:hover { border-color: var(--blue); color: var(--blue); }
+
+    /* ============================================================
+       DECORATIVE RULE
+    ============================================================ */
+    .blue-rule {
+      display: inline-block; width: 36px; height: 1.5px;
+      background: linear-gradient(90deg, var(--blue), var(--blue-light));
+      vertical-align: middle; margin-right: 14px;
+    }
+
+    /* ============================================================
+       SCROLL REVEAL
+    ============================================================ */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s var(--ease-out), transform .8s var(--ease-out); }
+    .reveal.visible { opacity: 1; transform: none; }
+    .reveal-left { opacity: 0; transform: translateX(-32px); transition: opacity .8s var(--ease-out), transform .8s var(--ease-out); }
+    .reveal-left.visible { opacity: 1; transform: none; }
+    .reveal-right { opacity: 0; transform: translateX(32px); transition: opacity .8s var(--ease-out), transform .8s var(--ease-out); }
+    .reveal-right.visible { opacity: 1; transform: none; }
+    .stagger > * { opacity: 0; transform: translateY(18px); transition: opacity .65s var(--ease-out), transform .65s var(--ease-out); }
+    .stagger.visible > *:nth-child(1) { opacity:1; transform:none; transition-delay:0s;    }
+    .stagger.visible > *:nth-child(2) { opacity:1; transform:none; transition-delay:.08s;  }
+    .stagger.visible > *:nth-child(3) { opacity:1; transform:none; transition-delay:.16s;  }
+    .stagger.visible > *:nth-child(4) { opacity:1; transform:none; transition-delay:.24s;  }
+    .stagger.visible > *:nth-child(5) { opacity:1; transform:none; transition-delay:.32s;  }
+
+    /* ============================================================
+       HERO
+    ============================================================ */
+    #hero {
+      min-height: 100vh; display: flex; align-items: center;
+      padding: calc(var(--nav-h) + 64px) 0 80px;
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 80px; align-items: center;
+    }
+
+    /* Tag / label row */
+    .hero-tag { display: flex; align-items: center; margin-bottom: 26px; }
+
+    /* Headline */
+    .hero-headline {
+      font-size: clamp(2.8rem, 5vw, 4.8rem);
+      line-height: 1.05; margin-bottom: 24px;
+      letter-spacing: -0.02em;
+    }
+    .hero-headline em {
+      font-style: normal;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--blue-light) 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-sub { font-size: .97rem; color: var(--muted); max-width: 420px; margin-bottom: 40px; line-height: 1.8; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+
+    /* ── Visual side ────────────────────────────────── */
+    .hero-visual { position: relative; height: 540px; }
+
+    /* Main panel */
+    .hero-panel {
+      position: absolute; top: 0; right: 0;
+      width: 90%; height: 90%;
+      background: var(--off);
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    /* Animated light-cone inside panel */
+    .hero-panel::before {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        conic-gradient(from 210deg at 60% 50%,
+          transparent 0deg,
+          rgba(26,110,250,0.14) 16deg,
+          transparent 36deg,
+          transparent 55deg,
+          rgba(106,170,255,0.08) 70deg,
+          transparent 85deg,
+          transparent 160deg,
+          rgba(26,110,250,0.07) 178deg,
+          transparent 195deg
+        ),
+        radial-gradient(ellipse 55% 65% at 58% 48%, rgba(214,232,255,0.85) 0%, rgba(238,242,248,0.3) 55%, transparent 80%);
+      animation: coneSpin 22s linear infinite;
+    }
+    @keyframes coneSpin { from { transform: rotate(0); } to { transform: rotate(360deg); } }
+
+    /* Bottom fade */
+    .hero-panel::after {
+      content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 35%;
+      background: linear-gradient(to top, var(--off), transparent);
+    }
+
+    /* LED / bulb SVG */
+    .hero-bulb {
+      position: absolute; top: 46%; left: 55%;
+      transform: translate(-50%, -52%);
+      z-index: 2; opacity: 0.55;
+    }
+
+    /* Floating stat card */
+    .hero-stat-card {
+      position: absolute; bottom: 0; left: 0;
+      width: 58%; background: var(--white);
+      border: 1px solid var(--border);
+      z-index: 4; padding: 24px 28px;
+      box-shadow: var(--shadow-lg);
+    }
+    /* Accent top line */
+    .hero-stat-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--blue), var(--blue-light), transparent);
+    }
+
+    .stat-row { display: flex; gap: 24px; }
+    .stat-num { font-family: var(--font-display); font-size: 1.9rem; font-weight: 700; color: var(--blue); line-height: 1; }
+    .stat-lbl { font-family: var(--font-mono); font-size: .58rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted2); margin-top: 5px; }
+
+    /* Blue glow blob */
+    .hero-glow {
+      position: absolute; top: 15%; right: -50px;
+      width: 200px; height: 200px;
+      background: radial-gradient(circle, rgba(26,110,250,0.2) 0%, transparent 70%);
+      filter: blur(40px); pointer-events: none;
+      animation: gFloat 8s ease-in-out infinite; z-index: 0;
+    }
+    @keyframes gFloat { 0%,100%{transform:translateY(0);opacity:.7} 50%{transform:translateY(-16px);opacity:1} }
+
+    /* Corner bracket */
+    .hero-bracket {
+      position: absolute; top: -12px; right: -12px;
+      width: 40px; height: 40px;
+      border-top: 1.5px solid var(--blue-light);
+      border-right: 1.5px solid var(--blue-light);
+      opacity: 0.5;
+    }
+
+    /* Side text tag */
+    .hero-sidetag {
+      position: absolute; right: -24px; top: 50%;
+      transform: translateY(-50%) rotate(90deg);
+      font-family: var(--font-mono); font-size: .54rem;
+      letter-spacing: .28em; text-transform: uppercase;
+      color: var(--steel-light); white-space: nowrap;
+    }
+
+    /* ============================================================
+       TRUST BAR
+    ============================================================ */
+    #trust {
+      background: var(--off);
+      border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+      padding: 24px 0;
+    }
+    .trust-bar { display: flex; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap; }
+    .trust-item { display: flex; align-items: center; gap: 10px; }
+    .trust-item svg { width: 18px; height: 18px; color: var(--blue); flex-shrink: 0; }
+    .trust-item span { font-family: var(--font-mono); font-size: .66rem; letter-spacing: .13em; text-transform: uppercase; color: var(--muted); }
+    .trust-sep { width: 1px; height: 24px; background: var(--border); }
+
+    /* ============================================================
+       ABOUT
+    ============================================================ */
+    #about { background: var(--white); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 96px; align-items: center; }
+
+    .about-img-wrap { position: relative; }
+    .about-img-box {
+      width: 100%; aspect-ratio: 4/5;
+      background: var(--off); border: 1px solid var(--border);
+      position: relative; overflow: hidden;
+    }
+    /* Technical grid overlay on image placeholder */
+    .about-img-box::before {
+      content: ''; position: absolute; inset: 0;
+      background:
+        linear-gradient(0deg,  rgba(26,110,250,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(26,110,250,0.05) 1px, transparent 1px),
+        radial-gradient(ellipse 55% 60% at 50% 40%, rgba(214,232,255,0.9) 0%, transparent 70%);
+      background-size: 32px 32px, 32px 32px, 100% 100%;
+    }
+    /* Bulb SVG */
+    .about-img-box::after {
+      content: ''; position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 160' fill='none'%3E%3Ccircle cx='60' cy='55' r='42' stroke='%231A6EFA' stroke-width='0.7' stroke-dasharray='4 5' opacity='0.35'/%3E%3Ccircle cx='60' cy='55' r='28' stroke='%231A6EFA' stroke-width='0.5' opacity='0.2'/%3E%3Cellipse cx='60' cy='50' rx='22' ry='22' fill='%231A6EFA' fill-opacity='0.07'/%3E%3Cpath d='M38 50 A22 22 0 0 1 82 50 Q82 66 72 74 L72 84 L48 84 Q38 66 38 50Z' stroke='%231A6EFA' stroke-width='1.3' fill='%231A6EFA' fill-opacity='0.06'/%3E%3Crect x='48' y='84' width='24' height='5' stroke='%231A6EFA' stroke-width='1.1' fill='none'/%3E%3Crect x='50' y='92' width='20' height='5' stroke='%231A6EFA' stroke-width='1.1' fill='none'/%3E%3Crect x='52' y='100' width='16' height='7' rx='1' stroke='%231A6EFA' stroke-width='1.1' fill='none'/%3E%3Cline x1='60' y1='13' x2='60' y2='2'  stroke='%231A6EFA' stroke-width='1' opacity='0.45'/%3E%3Cline x1='88' y1='50' x2='99' y2='50' stroke='%231A6EFA' stroke-width='1' opacity='0.45'/%3E%3Cline x1='32' y1='50' x2='21' y2='50' stroke='%231A6EFA' stroke-width='1' opacity='0.45'/%3E%3Cline x1='80' y1='27' x2='88' y2='19' stroke='%231A6EFA' stroke-width='1' opacity='0.45'/%3E%3Cline x1='40' y1='27' x2='32' y2='19' stroke='%231A6EFA' stroke-width='1' opacity='0.45'/%3E%3C/svg%3E") center 38% / 155px no-repeat;
+      opacity: 0.9;
+    }
+    /* Corner brackets */
+    .c-tl { position: absolute; top: -12px; left: -12px; width: 44px; height: 44px; border-top: 1.5px solid var(--blue); border-left: 1.5px solid var(--blue); opacity: .35; }
+    .c-br { position: absolute; bottom: -12px; right: -12px; width: 44px; height: 44px; border-bottom: 1.5px solid var(--steel-light); border-right: 1.5px solid var(--steel-light); opacity: .4; }
+
+    .about-badge {
+      position: absolute; bottom: -18px; right: -24px;
+      background: var(--blue); color: var(--white);
+      padding: 14px 18px; text-align: center; box-shadow: var(--glow-blue);
+    }
+    .about-badge-num { font-family: var(--font-display); font-size: 2rem; font-weight: 700; line-height: 1; }
+    .about-badge-txt { font-family: var(--font-mono); font-size: .55rem; letter-spacing: .16em; text-transform: uppercase; margin-top: 4px; opacity: .8; }
+
+    .about-heading { font-size: clamp(1.9rem, 3.6vw, 3rem); margin-bottom: 20px; letter-spacing: -.02em; }
+    .about-text { font-size: .94rem; color: var(--muted); line-height: 1.85; margin-bottom: 16px; }
+
+    .about-values { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 36px; }
+    .about-value {
+      display: flex; gap: 13px; align-items: flex-start;
+      padding: 18px; background: var(--off); border: 1px solid var(--border);
+      transition: border-color .25s, box-shadow .25s;
+    }
+    .about-value:hover { border-color: rgba(26,110,250,.3); box-shadow: var(--shadow); }
+    .about-value svg { width: 18px; height: 18px; color: var(--blue); flex-shrink: 0; margin-top: 2px; }
+    .about-value-title { font-family: var(--font-display); font-size: .78rem; font-weight: 600; color: var(--ink); margin-bottom: 4px; letter-spacing: -.01em; }
+    .about-value-desc  { font-size: .81rem; color: var(--muted); line-height: 1.6; }
+
+    /* ============================================================
+       SERVICES
+    ============================================================ */
+    #services { background: var(--off); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+    .section-head { text-align: center; margin-bottom: 64px; }
+    .section-head .mono { display: block; margin-bottom: 12px; }
+    .section-head h2 { font-size: clamp(1.9rem, 3.6vw, 3rem); letter-spacing: -.02em; margin-bottom: 12px; }
+    .section-head p  { max-width: 440px; margin: 0 auto; font-size: .91rem; color: var(--muted); }
+
+    .services-grid { display: grid; grid-template-columns: repeat(4,1fr); border: 1px solid var(--border); }
+    .service-card {
+      padding: 40px 30px; border-right: 1px solid var(--border);
+      position: relative; overflow: hidden;
+      background: var(--white);
+      transition: background .3s ease, box-shadow .3s ease;
+    }
+    .service-card:last-child { border-right: none; }
+    /* Top blue sweep on hover */
+    .service-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--blue), var(--blue-light));
+      transform: scaleX(0); transform-origin: left;
+      transition: transform .4s var(--ease-out);
+    }
+    .service-card:hover { background: var(--off); }
+    .service-card:hover::before { transform: scaleX(1); }
+
+    .service-icon { width: 38px; height: 38px; color: var(--blue); margin-bottom: 22px; }
+    .service-num {
+      font-family: var(--font-display); font-size: 4.5rem; font-weight: 700;
+      color: rgba(26,110,250,0.04); line-height: 1;
+      position: absolute; top: 10px; right: 16px; pointer-events: none;
+      transition: color .3s ease;
+    }
+    .service-card:hover .service-num { color: rgba(26,110,250,0.09); }
+    .service-title { font-family: var(--font-display); font-size: 1.2rem; font-weight: 600; color: var(--ink); margin-bottom: 10px; letter-spacing: -.01em; }
+    .service-desc  { font-size: .83rem; color: var(--muted); line-height: 1.8; }
+
+    /* ============================================================
+       REVIEWS
+    ============================================================ */
+    #reviews { background: var(--white); }
+    .reviews-layout { display: grid; grid-template-columns: 240px 1fr; gap: 72px; align-items: start; }
+    .reviews-aside h2 { font-size: clamp(1.8rem, 3vw, 2.6rem); margin-bottom: 12px; letter-spacing: -.02em; }
+    .reviews-aside p  { font-size: .89rem; color: var(--muted); margin-bottom: 28px; }
+
+    .rating-block { display: flex; align-items: center; gap: 14px; margin-bottom: 32px; }
+    .rating-big   { font-family: var(--font-display); font-size: 3rem; font-weight: 700; color: var(--blue); line-height: 1; }
+    .stars        { display: flex; gap: 3px; }
+    .stars svg    { width: 14px; height: 14px; color: var(--blue-mid); }
+    .stars-lbl    { font-family: var(--font-mono); font-size: .59rem; letter-spacing: .13em; text-transform: uppercase; color: var(--muted2); margin-top: 4px; }
+
+    .reviews-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+    .review-card {
+      background: var(--off); border: 1px solid var(--border);
+      padding: 30px; position: relative; overflow: hidden;
+      transition: border-color .25s, box-shadow .25s;
+    }
+    .review-card:hover { border-color: rgba(26,110,250,.25); box-shadow: var(--shadow); }
+    /* Blue micro accent */
+    .review-card::before {
+      content: ''; position: absolute; top: 0; left: 0;
+      width: 28px; height: 2px;
+      background: linear-gradient(90deg, var(--blue), transparent);
+      transition: width .3s ease;
+    }
+    .review-card:hover::before { width: 60px; }
+
+    .review-stars { display: flex; gap: 2px; margin-bottom: 12px; }
+    .review-stars svg { width: 11px; height: 11px; color: var(--blue-mid); }
+    .review-text {
+      font-size: .92rem; color: var(--ink2); line-height: 1.8; margin-bottom: 18px;
+      font-weight: 300;
+    }
+    .review-author { font-family: var(--font-mono); font-size: .62rem; letter-spacing: .16em; text-transform: uppercase; color: var(--blue); }
+
+    /* ============================================================
+       GALLERY
+    ============================================================ */
+    #gallery { background: var(--off); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(12,1fr);
+      grid-template-rows: repeat(2, 255px);
+      gap: 3px;
+    }
+    .gallery-item {
+      background: var(--white); border: 1px solid var(--border);
+      overflow: hidden; position: relative;
+      transition: border-color .25s;
+    }
+    .gallery-item:hover { border-color: rgba(26,110,250,.3); }
+    .gallery-item:nth-child(1) { grid-column: span 5; }
+    .gallery-item:nth-child(2) { grid-column: span 3; }
+    .gallery-item:nth-child(3) { grid-column: span 4; }
+    .gallery-item:nth-child(4) { grid-column: span 4; }
+    .gallery-item:nth-child(5) { grid-column: span 4; }
+    .gallery-item:nth-child(6) { grid-column: span 4; }
+
+    /* Technical grid texture inside tiles */
+    .gallery-item::before {
+      content: ''; position: absolute; inset: 0;
+      background:
+        linear-gradient(0deg,  rgba(26,110,250,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(26,110,250,0.04) 1px, transparent 1px),
+        radial-gradient(ellipse 55% 55% at 50% 40%, rgba(214,232,255,0.6) 0%, transparent 70%);
+      background-size: 24px 24px, 24px 24px, 100% 100%;
+    }
+    .gallery-item::after {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(26,110,250,0.05) 0%, transparent 50%);
+      opacity: 0; transition: opacity .3s ease;
+    }
+    .gallery-item:hover::after { opacity: 1; }
+    .gallery-label { position: absolute; bottom: 12px; left: 14px; font-family: var(--font-mono); font-size: .57rem; letter-spacing: .18em; text-transform: uppercase; color: var(--muted2); z-index: 2; }
+    .gallery-icon { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); color: var(--blue); opacity: .12; }
+    .gallery-icon svg { width: 44px; height: 44px; }
+
+    /* ============================================================
+       CONTACT
+    ============================================================ */
+    #contact { background: var(--white); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    .contact-info h2 { font-size: clamp(1.8rem, 3vw, 2.7rem); margin-bottom: 14px; letter-spacing: -.02em; }
+    .contact-info > p { font-size: .92rem; color: var(--muted); margin-bottom: 44px; max-width: 330px; line-height: 1.85; }
+
+    .contact-item { display: flex; gap: 18px; align-items: flex-start; padding: 20px 0; border-bottom: 1px solid var(--border); }
+    .contact-item:first-of-type { border-top: 1px solid var(--border); }
+    .contact-icon-box { width: 40px; height: 40px; background: var(--blue-ultra); border: 1px solid var(--blue-pale); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .contact-icon-box svg { width: 17px; height: 17px; color: var(--blue); }
+    .contact-lbl { font-family: var(--font-mono); font-size: .61rem; letter-spacing: .18em; text-transform: uppercase; color: var(--muted2); margin-bottom: 4px; }
+    .contact-val { font-family: var(--font-display); font-size: 1rem; font-weight: 600; color: var(--ink); }
+    a.contact-val { transition: color .2s; }
+    a.contact-val:hover { color: var(--blue); }
+
+    /* Map */
+    .map-box { background: var(--off); border: 1px solid var(--border); height: 390px; position: relative; overflow: hidden; }
+    .map-box::before {
+      content: ''; position: absolute; inset: 0;
+      background:
+        linear-gradient(0deg,  rgba(26,110,250,0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(26,110,250,0.06) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    .map-box::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 50% 50% at 50% 50%, rgba(214,232,255,0.85) 0%, transparent 65%); }
+    .map-center { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); z-index: 2; text-align: center; }
+    .map-center svg { width: 42px; height: 42px; color: var(--blue); filter: drop-shadow(0 4px 12px rgba(26,110,250,.4)); }
+    .map-tag { background: var(--blue); color: var(--white); font-family: var(--font-mono); font-size: .62rem; letter-spacing: .15em; text-transform: uppercase; padding: 7px 14px; margin-top: 10px; display: inline-block; }
+    .map-link { position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); z-index: 3; }
+
+    /* ============================================================
+       CTA SECTION
+    ============================================================ */
+    #cta {
+      background: var(--ink);
+      overflow: hidden; position: relative;
+    }
+    /* Blue radial behind text */
+    #cta::before {
+      content: ''; position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 55% 120% at 0% 50%,   rgba(26,110,250,0.2) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 80%  at 100% 50%, rgba(26,110,250,0.1) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    /* Dot grid overlay */
+    #cta::after {
+      content: ''; position: absolute; inset: 0;
+      background-image: radial-gradient(circle, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 24px 24px; pointer-events: none;
+    }
+    .cta-inner { display: grid; grid-template-columns: 1fr auto; gap: 60px; align-items: center; padding: 80px 0; position: relative; z-index: 1; }
+    .cta-text h2 { font-size: clamp(1.9rem, 3.5vw, 3rem); color: var(--white); margin-bottom: 12px; letter-spacing: -.02em; }
+    .cta-text h2 em { font-style: normal; color: var(--blue-light); }
+    .cta-text p  { font-size: .92rem; color: var(--steel-light); }
+    .cta-actions { display: flex; flex-direction: column; gap: 12px; flex-shrink: 0; }
+    /* White outline button variant for dark CTA bg */
+    .btn-outline-white {
+      background: transparent; color: var(--white); border: 1px solid rgba(255,255,255,.2);
+      font-family: var(--font-mono); font-size: .68rem; letter-spacing: .18em; text-transform: uppercase;
+      padding: 14px 34px; display: inline-flex; align-items: center; gap: 10px;
+      transition: border-color .2s, background .2s;
+    }
+    .btn-outline-white:hover { border-color: rgba(255,255,255,.5); background: rgba(255,255,255,.06); }
+
+    /* ============================================================
+       FOOTER
+    ============================================================ */
+    footer { background: var(--ink2); padding: 40px 0 28px; border-top: 1px solid rgba(255,255,255,.06); }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+    .footer-logo { font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; color: var(--white); letter-spacing: -.01em; }
+    .footer-logo span { color: var(--blue-mid); }
+    .footer-copy { font-size: .74rem; color: var(--steel); text-align: center; line-height: 1.7; }
+    .footer-links { display: flex; gap: 22px; }
+    .footer-links a { font-family: var(--font-mono); font-size: .63rem; letter-spacing: .13em; text-transform: uppercase; color: var(--steel); transition: color .2s; }
+    .footer-links a:hover { color: var(--blue-light); }
+
+    /* ============================================================
+       RESPONSIVE
+    ============================================================ */
+    @media (max-width: 1100px) {
+      .services-grid { grid-template-columns: 1fr 1fr; }
+      .service-card:nth-child(2) { border-right: none; }
+      .service-card:nth-child(3) { border-top: 1px solid var(--border); border-right: 1px solid var(--border); }
+      .service-card:nth-child(4) { border-top: 1px solid var(--border); border-right: none; }
+    }
+    @media (max-width: 960px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 48px; }
+      .hero-visual { height: 360px; }
+      .about-grid { grid-template-columns: 1fr; gap: 56px; }
+      .about-img-wrap { max-width: 360px; }
+      .reviews-layout { grid-template-columns: 1fr; gap: 48px; }
+      .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+      .cta-inner { grid-template-columns: 1fr; text-align: center; }
+      .cta-actions { flex-direction: row; justify-content: center; }
+      .footer-inner { flex-direction: column; text-align: center; }
+    }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .mobile-call-btn { display: flex; }
+      .section-pad { padding: 70px 0; }
+      .services-grid { grid-template-columns: 1fr; }
+      .service-card { border-right: none !important; border-bottom: 1px solid var(--border); }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+      .gallery-item { grid-column: span 1 !important; height: 170px; }
+      .about-values { grid-template-columns: 1fr; }
+      .cta-actions { flex-direction: column; align-items: center; }
+      .about-badge { bottom: -12px; right: -8px; }
+    }
+    @media (max-width: 480px) {
+      .container { padding: 0 20px; }
+      .trust-sep { display: none; }
+      .trust-bar { gap: 16px; }
+    }
+
+    /* ============================================================
+       COOKIE CONSENT BANNER
+    ============================================================ */
+    #cookie-banner {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 200;
+      background: var(--ink); border-top: 1px solid rgba(26,110,250,.3);
+      padding: 16px 0;
+      animation: slideUp .4s var(--ease-out);
+    }
+    @keyframes slideUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
+    .cookie-inner {
+      max-width: var(--max-w); margin: 0 auto; padding: 0 40px;
+      display: flex; align-items: center; gap: 24px; flex-wrap: wrap;
+    }
+    .cookie-text {
+      display: flex; align-items: flex-start; gap: 10px;
+      flex: 1; min-width: 240px;
+      font-size: .82rem; color: var(--steel-light); line-height: 1.6;
+    }
+    .cookie-text svg { flex-shrink: 0; color: var(--blue-mid); margin-top: 2px; }
+    .cookie-actions { display: flex; gap: 10px; flex-shrink: 0; }
+
+    /* ============================================================
+       CONTACT FORM
+    ============================================================ */
+    .contact-form-wrap {
+      background: var(--off); border: 1px solid var(--border);
+      padding: 36px; position: relative;
+    }
+    /* Blue top accent */
+    .contact-form-wrap::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--blue), var(--blue-light), transparent);
+    }
+
+    .form-header {}
+
+    /* Success / error messages */
+    .form-msg {
+      display: flex; align-items: center; gap: 10px;
+      padding: 12px 16px; margin-bottom: 20px;
+      font-size: .85rem; font-weight: 500;
+    }
+    .form-msg--ok  { background: rgba(16,185,129,.08); border: 1px solid rgba(16,185,129,.25); color: #059669; }
+    .form-msg--err { background: rgba(239,68,68,.07);  border: 1px solid rgba(239,68,68,.2);   color: #dc2626; }
+
+    /* Row of two inputs */
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+    .form-group { margin-bottom: 18px; }
+    .form-group:last-child { margin-bottom: 0; }
+
+    .form-label {
+      display: block;
+      font-family: var(--font-mono); font-size: .62rem;
+      letter-spacing: .16em; text-transform: uppercase;
+      color: var(--muted); margin-bottom: 8px;
+    }
+    .form-label span { color: var(--blue); }
+
+    .form-input {
+      width: 100%; background: var(--white);
+      border: 1px solid var(--border);
+      color: var(--ink); font-family: var(--font-body);
+      font-size: .9rem; font-weight: 300;
+      padding: 11px 14px;
+      outline: none;
+      transition: border-color .2s ease, box-shadow .2s ease;
+      appearance: none; -webkit-appearance: none;
+    }
+    .form-input::placeholder { color: var(--muted2); }
+    .form-input:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(26,110,250,.1);
+    }
+    .form-input.is-invalid { border-color: #dc2626; box-shadow: 0 0 0 3px rgba(220,38,38,.08); }
+
+    /* Select wrapper */
+    .form-select-wrap { position: relative; }
+    .form-select { padding-right: 36px; cursor: pointer; }
+    .select-arrow {
+      position: absolute; right: 12px; top: 50%;
+      transform: translateY(-50%); pointer-events: none;
+      color: var(--muted2);
+    }
+
+    /* Textarea */
+    .form-textarea { resize: vertical; min-height: 100px; }
+
+    /* Validation error text */
+    .form-err {
+      display: block; font-size: .72rem; color: #dc2626;
+      margin-top: 5px; font-family: var(--font-mono);
+      letter-spacing: .04em;
+    }
+
+    /* RODO checkbox */
+    .form-consent { margin-top: 4px; }
+    .form-check {
+      display: flex; gap: 12px; align-items: flex-start;
+      cursor: pointer;
+    }
+    .form-check input[type="checkbox"] { position: absolute; opacity: 0; width: 0; height: 0; }
+    .check-box {
+      width: 18px; height: 18px; flex-shrink: 0;
+      border: 1.5px solid var(--border2); background: var(--white);
+      display: flex; align-items: center; justify-content: center;
+      transition: border-color .2s, background .2s;
+      margin-top: 1px;
+    }
+    .form-check input:checked ~ .check-box {
+      background: var(--blue); border-color: var(--blue);
+    }
+    .form-check input:checked ~ .check-box::after {
+      content: '';
+      width: 9px; height: 5px;
+      border-left: 2px solid white; border-bottom: 2px solid white;
+      transform: rotate(-45deg) translateY(-1px);
+      display: block;
+    }
+    .form-check input:focus ~ .check-box { box-shadow: 0 0 0 3px rgba(26,110,250,.15); }
+    .check-label { font-size: .8rem; color: var(--muted); line-height: 1.55; }
+
+    /* Submit button */
+    .form-submit { width: 100%; justify-content: center; margin-top: 8px; }
+    .form-submit:disabled { opacity: .6; cursor: not-allowed; }
+
+    /* Spinner inside button */
+    .spinner {
+      width: 14px; height: 14px;
+      border: 2px solid rgba(255,255,255,.35);
+      border-top-color: white;
+      animation: spin .7s linear infinite;
+      display: none;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    @media (max-width: 600px) {
+      .form-row { grid-template-columns: 1fr; }
+      .contact-form-wrap { padding: 24px 20px; }
+      .cookie-inner { padding: 0 20px; }
+      .cookie-actions { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- GTM noscript – odkomentuj razem z GTM w head:
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  -->
+
+  <!-- ============================================================
+       COOKIE CONSENT BANNER  (RODO / EU Cookie Law)
+  ============================================================ -->
+  <div id="cookie-banner" role="dialog" aria-live="polite" aria-label="Zgoda na pliki cookie" style="display:none">
+    <div class="cookie-inner">
+      <div class="cookie-text">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2c0 1.657 1.343 3 3 3a3 3 0 003 3c0 1.657 1.343 3 3 3a2.999 2.999 0 012.83 4"/><circle cx="12" cy="12" r="1"/><circle cx="8" cy="8" r="1"/><circle cx="8" cy="16" r="1"/></svg>
+        <span>Ta strona używa plików cookie do analizy ruchu (Google Analytics) i celów marketingowych (Google Ads). <a href="#" id="cookie-more" style="color:var(--blue);text-decoration:underline">Dowiedz się więcej</a></span>
+      </div>
+      <div class="cookie-actions">
+        <button id="cookie-reject" class="btn btn-outline" style="padding:10px 20px;font-size:.62rem">Tylko niezbędne</button>
+        <button id="cookie-accept" class="btn btn-blue"    style="padding:10px 20px;font-size:.62rem">Akceptuję wszystkie</button>
+      </div>
+    </div>
+  </div>
+  <nav id="navbar" role="navigation" aria-label="Nawigacja główna">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#" class="nav-logo" aria-label="Nalton Wadowice – strona główna">NALTON <span>WADOWICE</span></a>
+        <ul class="nav-links" role="list">
+          <li><a href="#about">O nas</a></li>
+          <li><a href="#services">Usługi</a></li>
+          <li><a href="#reviews">Opinie</a></li>
+          <li><a href="#gallery">Galeria</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+          <li><a href="tel:123123123" class="nav-cta btn">Zadzwoń</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menu mobilne" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu" role="navigation">
+    <a href="#about"    onclick="closeMobile()">O nas</a>
+    <a href="#services" onclick="closeMobile()">Usługi</a>
+    <a href="#reviews"  onclick="closeMobile()">Opinie</a>
+    <a href="#gallery"  onclick="closeMobile()">Galeria</a>
+    <a href="#contact"  onclick="closeMobile()">Kontakt</a>
+    <a href="tel:123123123" class="btn btn-blue mob-cta" style="text-align:center;justify-content:center;">Zadzwoń: 123 123 123</a>
+  </div>
+
+  <a href="tel:123123123" class="mobile-call-btn" aria-label="Zadzwoń teraz">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18H5a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+    Zadzwoń: 123 123 123
+  </a>
+
+  <!-- ── HERO ───────────────────────────────────────────────── -->
+  <section id="hero" aria-label="Baner główny">
+    <div class="container">
+      <div class="hero-grid">
+
+        <div>
+          <div class="hero-tag reveal">
+            <span class="blue-rule"></span>
+            <span class="mono">Oświetlenie Premium · Wadowice</span>
+          </div>
+          <h1 class="hero-headline reveal" style="transition-delay:.1s">
+            Precyzja światła<br>dla Twojej<br><em>przestrzeni</em>
+          </h1>
+          <p class="hero-sub reveal" style="transition-delay:.2s">
+            Projektujemy i montujemy oświetlenie, które łączy technologię z estetyką. Nowoczesne instalacje LED, podświetlenie elewacji, ogrody i wnętrza – robimy to z pasją i inżynierską precyzją.
+          </p>
+          <div class="hero-actions reveal" style="transition-delay:.3s">
+            <a href="tel:123123123" class="btn btn-blue">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18H5a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+              Zadzwoń teraz
+            </a>
+            <a href="#services" class="btn btn-outline">Nasze usługi</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-right">
+          <div class="hero-panel">
+            <div class="hero-bulb" aria-hidden="true">
+              <svg width="130" height="170" viewBox="0 0 130 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="65" cy="58" r="46" stroke="#1A6EFA" stroke-width=".8" stroke-dasharray="5 7" opacity=".35"/>
+                <circle cx="65" cy="58" r="30" stroke="#1A6EFA" stroke-width=".5" opacity=".2"/>
+                <ellipse cx="65" cy="52" rx="24" ry="24" fill="#1A6EFA" fill-opacity=".07"/>
+                <path d="M41 52 A24 24 0 0 1 89 52 Q89 70 78 79 L78 90 L52 90 Q41 71 41 52Z" stroke="#1A6EFA" stroke-width="1.4" fill="#1A6EFA" fill-opacity=".07"/>
+                <rect x="52" y="90" width="26" height="6" stroke="#1A6EFA" stroke-width="1.2" fill="none"/>
+                <rect x="54" y="99" width="22" height="6" stroke="#1A6EFA" stroke-width="1.2" fill="none"/>
+                <rect x="56" y="108" width="18" height="8" rx="1" stroke="#1A6EFA" stroke-width="1.2" fill="none"/>
+                <line x1="65" y1="12" x2="65" y2="0"  stroke="#1A6EFA" stroke-width="1.2" opacity=".45"/>
+                <line x1="96" y1="52" x2="108" y2="52" stroke="#1A6EFA" stroke-width="1.2" opacity=".45"/>
+                <line x1="34" y1="52" x2="22"  y2="52" stroke="#1A6EFA" stroke-width="1.2" opacity=".45"/>
+                <line x1="86" y1="29" x2="94"  y2="21" stroke="#1A6EFA" stroke-width="1.2" opacity=".45"/>
+                <line x1="44" y1="29" x2="36"  y2="21" stroke="#1A6EFA" stroke-width="1.2" opacity=".45"/>
+              </svg>
+            </div>
+          </div>
+          <div class="hero-glow" aria-hidden="true"></div>
+          <div class="hero-bracket" aria-hidden="true"></div>
+          <div class="hero-stat-card stagger">
+            <div class="stat-row">
+              <div><div class="stat-num">10+</div><div class="stat-lbl">Lat doświadczenia</div></div>
+              <div><div class="stat-num">500+</div><div class="stat-lbl">Realizacji</div></div>
+              <div><div class="stat-num">100%</div><div class="stat-lbl">Zadowolonych</div></div>
+            </div>
+          </div>
+          <div class="hero-sidetag" aria-hidden="true">NALTON WADOWICE · LED · OŚWIETLENIE · OD 2014</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TRUST BAR ──────────────────────────────────────────── -->
+  <div id="trust" role="complementary" aria-label="Dlaczego warto">
+    <div class="container">
+      <div class="trust-bar stagger">
+        <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Certyfikowane materiały</span></div>
+        <div class="trust-sep" aria-hidden="true"></div>
+        <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Realizacja w terminie</span></div>
+        <div class="trust-sep" aria-hidden="true"></div>
+        <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span>Ocena 5.0 w Google</span></div>
+        <div class="trust-sep" aria-hidden="true"></div>
+        <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg><span>Bezpłatna wycena</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── ABOUT ──────────────────────────────────────────────── -->
+  <section id="about" class="section-pad" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap reveal-left">
+          <div class="about-img-box" role="img" aria-label="Nalton – pracownia oświetleniowa w Wadowicach"></div>
+          <div class="c-tl" aria-hidden="true"></div>
+          <div class="c-br" aria-hidden="true"></div>
+          <div class="about-badge" aria-label="10 lat doświadczenia">
+            <div class="about-badge-num">10+</div>
+            <div class="about-badge-txt">Lat doświadczenia</div>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <div style="display:flex;align-items:center;margin-bottom:20px"><span class="blue-rule"></span><span class="mono">Kim jesteśmy</span></div>
+          <h2 id="about-heading" class="about-heading">Technologia światła<br>w każdym detalu</h2>
+          <p class="about-text">Nalton to firma z Wadowic specjalizująca się w kompleksowym projektowaniu i montażu oświetlenia. Od ponad dekady realizujemy zlecenia dla klientów indywidualnych, deweloperów i firm z całego regionu.</p>
+          <p class="about-text">Łączymy nowoczesne technologie LED ze starannością wykonania. Każda instalacja to precyzyjny projekt – od doboru źródeł światła po finalny odbiór techniczny.</p>
+          <div class="about-values stagger">
+            <div class="about-value"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><div><div class="about-value-title">Jakość premium</div><div class="about-value-desc">Wyłącznie sprawdzone produkty od certyfikowanych producentów</div></div></div>
+            <div class="about-value"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><div><div class="about-value-title">Terminowość</div><div class="about-value-desc">Realizujemy zlecenia zgodnie z ustalonym harmonogramem</div></div></div>
+            <div class="about-value"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg><div><div class="about-value-title">Bezpłatne doradztwo</div><div class="about-value-desc">Konsultacja i projekt przed każdą realizacją bez opłat</div></div></div>
+            <div class="about-value"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><div><div class="about-value-title">Gwarancja na prace</div><div class="about-value-desc">Pełna gwarancja na materiały i wykonane instalacje</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ───────────────────────────────────────────── -->
+  <section id="services" class="section-pad" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="mono">Co oferujemy</span>
+        <h2 id="services-heading">Usługi, które zmieniają przestrzeń</h2>
+        <p>Kompleksowe realizacje oświetleniowe – od projektu po finalny montaż i odbiór techniczny.</p>
+      </div>
+      <div class="services-grid stagger">
+        <article class="service-card" aria-label="Oświetlenie wnętrz">
+          <span class="service-num" aria-hidden="true">01</span>
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0018 8 6 6 0 006 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 018.91 14"/></svg>
+          <h3 class="service-title">Oświetlenie wnętrz</h3>
+          <p class="service-desc">Oświetlenie mieszkań, domów i obiektów komercyjnych. Projektujemy scenariusze świetlne dopasowane do charakteru każdego wnętrza.</p>
+        </article>
+        <article class="service-card" aria-label="Instalacje LED">
+          <span class="service-num" aria-hidden="true">02</span>
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <h3 class="service-title">Instalacje LED</h3>
+          <p class="service-desc">Nowoczesne systemy LED: taśmy, panele, downlighty. Energooszczędne rozwiązania z możliwością sterowania inteligentnego.</p>
+        </article>
+        <article class="service-card" aria-label="Oświetlenie ogrodowe">
+          <span class="service-num" aria-hidden="true">03</span>
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V12"/><path d="M5 12H2a10 10 0 0020 0h-3"/><path d="M12 12C12 7 8 3 8 3s4 4 4 9"/><path d="M12 12C12 7 16 3 16 3s-4 4-4 9"/></svg>
+          <h3 class="service-title">Oświetlenie ogrodowe</h3>
+          <p class="service-desc">Iluminacje ogrodów, podjazdów i terenów zielonych. Podkreślamy architekturę krajobrazu i zapewniamy bezpieczeństwo posesji.</p>
+        </article>
+        <article class="service-card" aria-label="Podświetlenie elewacji">
+          <span class="service-num" aria-hidden="true">04</span>
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+          <h3 class="service-title">Podświetlenie elewacji</h3>
+          <p class="service-desc">Efektowna iluminacja budynków mieszkalnych i komercyjnych. Wyeksponujemy architekturę Twojego obiektu z wyjątkowym efektem nocnym.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── REVIEWS ────────────────────────────────────────────── -->
+  <section id="reviews" class="section-pad" aria-labelledby="reviews-heading">
+    <div class="container">
+      <div class="reviews-layout">
+        <div class="reveal-left">
+          <span class="mono" style="display:block;margin-bottom:14px">Opinie klientów</span>
+          <h2 id="reviews-heading">Co mówią<br>nasi klienci</h2>
+          <p>Realne doświadczenia osób, którym zaufali swoje wnętrza i ogrody.</p>
+          <div class="rating-block">
+            <div class="rating-big">5.0</div>
+            <div>
+              <div class="stars" aria-label="Ocena 5 na 5">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <div class="stars-lbl">Ocena klientów Google</div>
+            </div>
+          </div>
+          <a href="tel:123123123" class="btn btn-blue">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18H5a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+            Dołącz do nich
+          </a>
+        </div>
+        <div class="reviews-grid stagger">
+          <article class="review-card"><div class="review-stars" aria-label="5/5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p class="review-text">Top firma w Wadowicach – nigdy nie wyszedłem niezadowolony z efektów. Każda realizacja to prawdziwa precyzja i dbałość o szczegóły.</p><div class="review-author">Klient indywidualny · Wadowice</div></article>
+          <article class="review-card"><div class="review-stars" aria-label="5/5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p class="review-text">Profesjonalny zespół i rewelacyjna atmosfera współpracy. Projekt ogrodu wyszedł powyżej wszelkich oczekiwań – polecam!</p><div class="review-author">Klientka indywidualna · Andrychów</div></article>
+          <article class="review-card"><div class="review-stars" aria-label="5/5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p class="review-text">Najlepsza firma od oświetlenia w okolicy. Terminowość, estetyka i solidne wykonanie – wszystko na najwyższym poziomie.</p><div class="review-author">Klient biznesowy · Wadowice</div></article>
+          <article class="review-card"><div class="review-stars" aria-label="5/5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p class="review-text">Pełen profesjonalizm na każdym etapie – od wyceny po odbiór. Klimat i obsługa top, efekty oszałamiające. Polecam każdemu!</p><div class="review-author">Klientka · Kalwaria Zebrzydowska</div></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── GALLERY ────────────────────────────────────────────── -->
+  <section id="gallery" class="section-pad" aria-labelledby="gallery-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="mono">Nasze realizacje</span>
+        <h2 id="gallery-heading">Galeria projektów</h2>
+        <p>Wybrane realizacje – wnętrza, ogrody i elewacje z ostatnich miesięcy.</p>
+      </div>
+      <div class="gallery-grid stagger" role="list">
+        <div class="gallery-item" role="listitem" aria-label="Oświetlenie wnętrz"><div class="gallery-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0018 8 6 6 0 006 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 018.91 14"/></svg></div><div class="gallery-label">Oświetlenie wnętrz</div></div>
+        <div class="gallery-item" role="listitem" aria-label="Taśmy LED"><div class="gallery-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></div><div class="gallery-label">Taśmy LED</div></div>
+        <div class="gallery-item" role="listitem" aria-label="Ogród nocny"><div class="gallery-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M12 22V12"/><path d="M5 12H2a10 10 0 0020 0h-3"/></svg></div><div class="gallery-label">Ogród nocny</div></div>
+        <div class="gallery-item" role="listitem" aria-label="Elewacja"><div class="gallery-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></div><div class="gallery-label">Elewacja</div></div>
+        <div class="gallery-item" role="listitem" aria-label="Salon"><div class="gallery-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0018 8 6 6 0 006 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 018.91 14"/></svg></div><div class="gallery-label">Salon Premium</div></div>
+        <div class="gallery-item" role="listitem" aria-label="Podjazd"><div class="gallery-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/></svg></div><div class="gallery-label">Podjazd i taras</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ────────────────────────────────────────────── -->
+  <section id="contact" class="section-pad" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="reveal-left">
+          <span class="mono" style="display:block;margin-bottom:14px">Kontakt</span>
+          <h2 id="contact-heading">Napisz lub zadzwoń –<br>odpowiemy szybko</h2>
+          <p>Chętnie odpowiemy na pytania, przygotujemy bezpłatną wycenę i umówimy wygodny termin.</p>
+          <div class="contact-item">
+            <div class="contact-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18H5a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg></div>
+            <div><div class="contact-lbl">Telefon</div><a href="tel:123123123" class="contact-val">123 123 123</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="contact-lbl">Adres</div><div class="contact-val" style="font-size:.95rem;font-weight:500">Lwowska 34, 34-100 Wadowice</div></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div><div class="contact-lbl">Godziny pracy</div><div class="contact-val" style="font-size:.92rem;font-weight:500">Pn–Pt 8:00–18:00 · Sb 9:00–14:00</div></div>
+          </div>
+        </div>
+        <!-- ── FORMULARZ KONTAKTOWY ─────────────────────────── -->
+        <div class="reveal-right">
+
+          <!-- Formularz -->
+          <div class="contact-form-wrap" id="contactFormWrap">
+            <div class="form-header">
+              <span class="mono" style="margin-bottom:10px;display:block">Wyślij wiadomość</span>
+              <p style="font-size:.88rem;color:var(--muted);margin-bottom:24px">Odpiszemy w ciągu 24 godzin. Wycena zawsze bezpłatna.</p>
+            </div>
+
+            <!-- Sukces / błąd komunikat -->
+            <div id="formSuccess" class="form-msg form-msg--ok" style="display:none" role="alert">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Dziękujemy! Odezwiemy się wkrótce.
+            </div>
+            <div id="formError" class="form-msg form-msg--err" style="display:none" role="alert">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              Coś poszło nie tak. Zadzwoń do nas: <a href="tel:123123123" style="color:var(--blue)">123 123 123</a>
+            </div>
+
+            <form id="contactForm" novalidate
+                  action="submit.php"
+                  method="POST"
+                  name="kontakt-nalton">
+              <!-- Honeypot antyspam -->
+              <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="f-name" class="form-label">Imię i nazwisko <span aria-hidden="true">*</span></label>
+                  <input type="text" id="f-name" name="imie" class="form-input" placeholder="Jan Kowalski" required autocomplete="name" />
+                  <span class="form-err" id="err-name"></span>
+                </div>
+                <div class="form-group">
+                  <label for="f-phone" class="form-label">Telefon <span aria-hidden="true">*</span></label>
+                  <input type="tel" id="f-phone" name="telefon" class="form-input" placeholder="600 123 456" required autocomplete="tel" />
+                  <span class="form-err" id="err-phone"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="f-email" class="form-label">E-mail</label>
+                <input type="email" id="f-email" name="email" class="form-input" placeholder="jan@firma.pl" autocomplete="email" />
+                <span class="form-err" id="err-email"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="f-service" class="form-label">Rodzaj usługi <span aria-hidden="true">*</span></label>
+                <div class="form-select-wrap">
+                  <select id="f-service" name="usluga" class="form-input form-select" required>
+                    <option value="" disabled selected>Wybierz usługę...</option>
+                    <option value="wnetrza">Oświetlenie wnętrz</option>
+                    <option value="led">Instalacje LED</option>
+                    <option value="ogrod">Oświetlenie ogrodowe</option>
+                    <option value="elewacja">Podświetlenie elewacji</option>
+                    <option value="inne">Inne / nie wiem jeszcze</option>
+                  </select>
+                  <svg class="select-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                </div>
+                <span class="form-err" id="err-service"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="f-msg" class="form-label">Wiadomość</label>
+                <textarea id="f-msg" name="wiadomosc" class="form-input form-textarea" placeholder="Opisz krótko czego potrzebujesz – adres inwestycji, zakres prac, termin..."></textarea>
+              </div>
+
+              <div class="form-group form-consent">
+                <label class="form-check">
+                  <input type="checkbox" id="f-rodo" name="rodo" required />
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-label">Wyrażam zgodę na przetwarzanie moich danych osobowych w celu odpowiedzi na zapytanie, zgodnie z <a href="#" style="color:var(--blue)">polityką prywatności</a>. <span aria-hidden="true">*</span></span>
+                </label>
+                <span class="form-err" id="err-rodo"></span>
+              </div>
+
+              <button type="submit" class="btn btn-blue form-submit" id="formSubmitBtn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                <span id="submitText">Wyślij zapytanie</span>
+                <span class="spinner" aria-hidden="true"></span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Mapa pod formularzem -->
+          <div class="map-box" role="img" aria-label="Mapa – Nalton Wadowice, Lwowska 34" style="margin-top:16px;height:220px">
+            <div class="map-center">
+              <svg viewBox="0 0 24 24" fill="var(--blue)" stroke="none" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <div class="map-tag">Nalton · Lwowska 34, Wadowice</div>
+            </div>
+            <a href="https://maps.google.com/?q=Lwowska+34+Wadowice" target="_blank" rel="noopener noreferrer" class="btn btn-outline map-link" style="font-size:.62rem">Otwórz w Google Maps</a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ────────────────────────────────────────────────── -->
+  <section id="cta" aria-label="Wezwanie do działania">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <div class="cta-text">
+          <h2>Gotowy na wyjątkowe<br>oświetlenie? <em>Zadzwoń.</em></h2>
+          <p>Jeden telefon wystarczy, by rozpocząć transformację Twojej przestrzeni. Wycena bezpłatna – działamy sprawnie i rzetelnie.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="tel:123123123" class="btn btn-blue"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18H5a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>123 123 123</a>
+          <a href="#contact" class="btn-outline-white">Gdzie jesteśmy</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────── -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">NALTON <span>WADOWICE</span></div>
+        <div class="footer-copy">© 2025 Nalton Wadowice · Lwowska 34, 34-100 Wadowice<br>Tel: <a href="tel:123123123" style="color:var(--blue-mid)">123 123 123</a></div>
+        <nav class="footer-links" aria-label="Linki w stopce">
+          <a href="#about">O nas</a>
+          <a href="#services">Usługi</a>
+          <a href="#contact">Kontakt</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* ============================================================
+       UTILITY
+    ============================================================ */
+    function gtag(){window.dataLayer=window.dataLayer||[];window.dataLayer.push(arguments);}
+
+    /* ============================================================
+       COOKIE CONSENT  (RODO)
+    ============================================================ */
+    (function(){
+      const banner  = document.getElementById('cookie-banner');
+      const CONSENT = 'nalton_cookie_consent';
+
+      // Sprawdź czy zgoda już udzielona
+      const saved = localStorage.getItem(CONSENT);
+      if (!saved) { banner.style.display = 'block'; }
+      else if (saved === 'all') { loadAnalytics(); }
+
+      document.getElementById('cookie-accept').addEventListener('click', function(){
+        localStorage.setItem(CONSENT, 'all');
+        banner.style.display = 'none';
+        loadAnalytics();
+        /* GA4 event – zgoda */
+        gtag('event', 'consent_given', { 'event_category': 'cookie', 'event_label': 'all' });
+      });
+
+      document.getElementById('cookie-reject').addEventListener('click', function(){
+        localStorage.setItem(CONSENT, 'minimal');
+        banner.style.display = 'none';
+      });
+
+      // Zaślepka dla linku "Dowiedz się więcej"
+      const moreLink = document.getElementById('cookie-more');
+      if(moreLink) moreLink.addEventListener('click', function(e){ e.preventDefault(); alert('Polityka prywatności – uzupełnij własny dokument przed wdrożeniem.'); });
+    })();
+
+    /* Ładuj skrypty analityczne dopiero po zgodzie */
+    function loadAnalytics(){
+      /*
+       * Po podaniu właściwych ID odkomentuj poniższe bloki:
+       *
+       * --- GA4 ---
+       * var s = document.createElement('script');
+       * s.async = true;
+       * s.src = 'https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX';
+       * document.head.appendChild(s);
+       * gtag('js', new Date());
+       * gtag('config', 'G-XXXXXXXXXX', { anonymize_ip: true });
+       * gtag('config', 'AW-XXXXXXXXX');  // Google Ads
+       *
+       * --- GTM (alternatywnie) ---
+       * (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
+       *  var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+       *  j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+       *  f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-XXXXXXX');
+       */
+      console.info('[Nalton] Analytics załadowane po zgodzie cookie.');
+    }
+
+    /* ============================================================
+       NAVBAR SCROLL
+    ============================================================ */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => { navbar.classList.toggle('scrolled', window.scrollY > 60); }, { passive: true });
+
+    /* ============================================================
+       HAMBURGER
+    ============================================================ */
+    const hamburger  = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('open');
+      hamburger.classList.toggle('open', open);
+      hamburger.setAttribute('aria-expanded', String(open));
+    });
+    function closeMobile() {
+      mobileMenu.classList.remove('open');
+      hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+    }
+    document.addEventListener('click', e => {
+      if (!navbar.contains(e.target) && !mobileMenu.contains(e.target)) closeMobile();
+    });
+
+    /* ============================================================
+       SCROLL REVEAL
+    ============================================================ */
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .stagger').forEach(el => obs.observe(el));
+
+    /* ============================================================
+       SMOOTH SCROLL
+    ============================================================ */
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const id = a.getAttribute('href');
+        if (id === '#') return;
+        const t = document.querySelector(id);
+        if (t) { e.preventDefault(); window.scrollTo({ top: t.getBoundingClientRect().top + scrollY - 68, behavior: 'smooth' }); closeMobile(); }
+      });
+    });
+
+    /* ============================================================
+       GA4 – śledzenie kliknięć w numer telefonu
+    ============================================================ */
+    document.querySelectorAll('a[href^="tel:"]').forEach(link => {
+      link.addEventListener('click', function(){
+        gtag('event', 'phone_click', {
+          'event_category': 'contact',
+          'event_label': this.getAttribute('href').replace('tel:',''),
+          'value': 1
+        });
+        /* Google Ads – konwersja kliknięcie w telefon */
+        /* gtag('event', 'conversion', { 'send_to': 'AW-XXXXXXXXX/XXXXXXXXXX' }); */
+      });
+    });
+
+    /* ============================================================
+       FORMULARZ KONTAKTOWY
+       – walidacja frontendowa + obsługa submit + GA4 events
+    ============================================================ */
+    (function(){
+      const form       = document.getElementById('contactForm');
+      const submitBtn  = document.getElementById('formSubmitBtn');
+      const submitText = document.getElementById('submitText');
+      const successMsg = document.getElementById('formSuccess');
+      const errorMsg   = document.getElementById('formError');
+
+      if (!form) return;
+
+      /* ── Pomocnicze ── */
+      function showErr(fieldId, msg){
+        const el = document.getElementById(fieldId);
+        if (el) el.textContent = msg;
+      }
+      function clearErrs(){
+        document.querySelectorAll('.form-err').forEach(el => el.textContent = '');
+        document.querySelectorAll('.form-input').forEach(el => el.classList.remove('is-invalid'));
+      }
+      function markInvalid(inputId, errId, msg){
+        const input = document.getElementById(inputId);
+        if (input) input.classList.add('is-invalid');
+        showErr(errId, msg);
+      }
+
+      /* ── Walidacja ── */
+      function validate(){
+        clearErrs();
+        let valid = true;
+
+        const name    = document.getElementById('f-name').value.trim();
+        const phone   = document.getElementById('f-phone').value.trim();
+        const email   = document.getElementById('f-email').value.trim();
+        const service = document.getElementById('f-service').value;
+        const rodo    = document.getElementById('f-rodo').checked;
+
+        if (!name || name.length < 2){
+          markInvalid('f-name', 'err-name', 'Podaj imię i nazwisko'); valid = false;
+        }
+        if (!phone || !/^[\d\s\+\-\(\)]{7,15}$/.test(phone)){
+          markInvalid('f-phone', 'err-phone', 'Podaj poprawny numer telefonu'); valid = false;
+        }
+        if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+          markInvalid('f-email', 'err-email', 'Niepoprawny adres e-mail'); valid = false;
+        }
+        if (!service){
+          markInvalid('f-service', 'err-service', 'Wybierz rodzaj usługi'); valid = false;
+        }
+        if (!rodo){
+          showErr('err-rodo', 'Wymagana zgoda na przetwarzanie danych'); valid = false;
+        }
+
+        return valid;
+      }
+
+      /* ── Live-clear błędu po poprawie ── */
+      ['f-name','f-phone','f-email','f-service'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('input', function(){
+          this.classList.remove('is-invalid');
+          const errId = 'err-' + id.replace('f-','');
+          showErr(errId, '');
+        });
+      });
+
+      /* ── Submit ── */
+      form.addEventListener('submit', async function(e){
+        e.preventDefault();
+        if (!validate()) return;
+
+        /* Spinner start */
+        submitBtn.disabled = true;
+        submitText.textContent = 'Wysyłanie...';
+        const spinner = submitBtn.querySelector('.spinner');
+        if (spinner) spinner.style.display = 'inline-block';
+        successMsg.style.display = 'none';
+        errorMsg.style.display   = 'none';
+
+        /* GA4: formularz wypełniony, przed wysyłką */
+        gtag('event', 'form_start', {
+          'event_category': 'contact_form',
+          'event_label': document.getElementById('f-service').value
+        });
+
+        try {
+          /* ── PHP backend: submit.php ────────────────────────── */
+          const formData = new FormData(form);
+          const resp = await fetch('submit.php', {
+            method: 'POST',
+            body: formData
+          });
+
+          let result = {};
+          try { result = await resp.json(); } catch(e) {}
+
+          // Sukces gdy baza zapisała dane (success: true) – niezależnie od maila
+          if (result.success) {
+            /* Sukces */
+            successMsg.style.display = 'flex';
+            form.reset();
+
+            /* GA4: konwersja formularz */
+            gtag('event', 'form_submit', {
+              'event_category': 'contact_form',
+              'event_label': 'success',
+              'value': 1
+            });
+            /* Google Ads konwersja – formularz */
+            /* gtag('event', 'conversion', { 'send_to': 'AW-XXXXXXXXX/YYYYYYYYYY' }); */
+
+            /* Scroll do komunikatu sukcesu */
+            successMsg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+          } else {
+            // Błąd walidacji lub serwera – pokaż komunikat z PHP jeśli jest
+            const msg = result.message || ('Błąd serwera HTTP ' + resp.status);
+            throw new Error(msg);
+          }
+
+        } catch(err) {
+          errorMsg.style.display = 'flex';
+          gtag('event', 'form_error', { 'event_category': 'contact_form', 'event_label': err.message });
+          errorMsg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        } finally {
+          submitBtn.disabled = false;
+          submitText.textContent = 'Wyślij zapytanie';
+          if (spinner) spinner.style.display = 'none';
+        }
+      });
+    })();
+
+    /* ============================================================
+       GA4 – śledzenie scroll depth (25 / 50 / 75 / 90%)
+    ============================================================ */
+    (function(){
+      const milestones = [25, 50, 75, 90];
+      const reached = new Set();
+      window.addEventListener('scroll', function(){
+        const pct = Math.round((window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100);
+        milestones.forEach(m => {
+          if (pct >= m && !reached.has(m)){
+            reached.add(m);
+            gtag('event', 'scroll_depth', { 'event_category': 'engagement', 'event_label': m + '%', 'value': m });
+          }
+        });
+      }, { passive: true });
+    })();
+
+    /* ============================================================
+       GA4 – śledzenie sekcji w viewport (section engagement)
+    ============================================================ */
+    (function(){
+      const sectionObs = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting && entry.target.id){
+            gtag('event', 'section_view', {
+              'event_category': 'engagement',
+              'event_label': entry.target.id
+            });
+            sectionObs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.4 });
+      document.querySelectorAll('section[id]').forEach(s => sectionObs.observe(s));
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+# ================================================================
+#  NALTON WADOWICE – Bezpieczeństwo (.htaccess)
+#  Umieść w katalogu głównym projektu (obok index.html)
+# ================================================================
+
+# Blokuj dostęp do plików konfiguracyjnych i PHP (poza submit.php)
+<FilesMatch "^(config\.php|schema\.sql|\.env)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Zezwól tylko na submit.php z zewnątrz (admin chroniony osobno)
+<Files "submit.php">
+    Order Allow,Deny
+    Allow from all
+</Files>
+
+# Wyłącz listowanie katalogów
+Options -Indexes
+
+# Blokuj dostęp do ukrytych plików (.git, .env itp.)
+<FilesMatch "^\.">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Nagłówki bezpieczeństwa
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+
+# Kompresja GZIP (lepsza wydajność)
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json
+</IfModule>
+
+# Cache dla statycznych plików
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css             "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType image/png            "access plus 6 months"
+    ExpiresByType image/jpg            "access plus 6 months"
+    ExpiresByType image/jpeg           "access plus 6 months"
+    ExpiresByType image/svg+xml        "access plus 1 month"
+</IfModule>
